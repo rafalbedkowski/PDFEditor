@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="182" viewBox="0 0 330 182">
+  <defs>
+    <path id="spark" d="M0,-10 Q1,-1 9,0 Q1,1 0,10 Q-1,1 -9,0 Q-1,-1 0,-10Z"/>
+  </defs>
+  <ellipse cx="165" cy="94" rx="132" ry="66" fill="#ECF1FF"/>
+  <ellipse cx="165" cy="94" rx="149" ry="79" fill="none" stroke="#DCE5FC"/>
+  <g transform="rotate(-14.324 105 100)">
+    <rect x="49" y="43" width="99" height="117" rx="12" fill="#ADC3FA"/>
+    <rect x="49" y="39" width="99" height="117" rx="12" fill="#C5D6FF"/>
+    <rect x="60" y="51" width="78" height="65" rx="6" fill="#709DFF"/>
+    <circle cx="78" cy="69" r="8" fill="#FFF2BC"/>
+    <path d="M60,101 L79,82 L103,104 L127,74 L138,87 L138,110 Q138,116 132,116 H66 Q60,116 60,110 Z" fill="#3763C1"/>
+    <path d="M60,101 L72,93 L86,100 L110,87 L138,102 L138,110 Q138,116 132,116 H66 Q60,116 60,110 Z" fill="#2447A4"/>
+    <rect x="60" y="127" width="45" height="5" rx="2" fill="#87A8EF"/>
+    <rect x="60" y="138" width="27" height="5" rx="2" fill="#87A8EF"/>
+  </g>
+  <g transform="rotate(13.178 225 100)">
+    <rect x="188" y="41" width="95" height="119" rx="12" fill="#4EB9AE"/>
+    <rect x="188" y="37" width="95" height="119" rx="12" fill="#91E6D7"/>
+    <g fill="#2AA99F">
+      <rect x="199" y="55" width="67" height="6" rx="3"/>
+      <rect x="199" y="68" width="48" height="6" rx="3"/>
+      <rect x="199" y="81" width="61" height="6" rx="3"/>
+      <rect x="199" y="94" width="52" height="6" rx="3"/>
+    </g>
+    <path d="M218,139 L231,119 L244,125 L262,104 V139Z" fill="#39BCAB"/>
+  </g>
+  <rect x="107" y="23" width="116" height="151" rx="16" fill="#553AB6" fill-opacity=".15"/>
+  <rect x="110" y="15" width="110" height="150" rx="13" fill="#FFFFFF"/>
+  <path d="M127,21 H182 L214,53 V149 Q214,159 204,159 H126 Q116,159 116,149 V32 Q116,21 127,21Z" fill="#466DEC"/>
+  <path d="M182,21 L214,53 V77 L184,48Z" fill="#284AC6"/>
+  <path d="M182,21 L214,53 H191 Q182,53 182,44Z" fill="#BFD6FF"/>
+  <path d="M128,96 Q165,47 202,96 Q165,145 128,96Z" fill="#FFFFFF"/>
+  <circle cx="165" cy="96" r="17" fill="#182F78"/>
+  <circle cx="165" cy="96" r="10" fill="#6DE0D5"/>
+  <circle cx="170" cy="90" r="4" fill="#FFFFFF"/>
+  <rect x="148" y="138" width="34" height="4" rx="2" fill="#92ACFF"/>
+  <use href="#spark" transform="translate(39 44) scale(1.1)" fill="#5278FF"/>
+  <use href="#spark" transform="translate(288 133) scale(.84)" fill="#5174ED"/>
+  <use href="#spark" transform="translate(263 19) scale(.7)" fill="#43BCB7"/>
+  <circle cx="24" cy="128" r="3" fill="#53C4BB"/>
+  <circle cx="300" cy="70" r="3" fill="#ACBDFB"/>
+  <circle cx="85" cy="22" r="2.4" fill="#91AEFB"/>
+</svg>

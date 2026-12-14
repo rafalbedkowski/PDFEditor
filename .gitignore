@@ -1,0 +1,7 @@
+.deps/
+.venv/
+__pycache__/
+tessdata/
+build/
+dist/
+release/

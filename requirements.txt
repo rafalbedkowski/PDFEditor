@@ -1,0 +1,4 @@
+PyMuPDF==1.26.7
+fonttools==4.61.1
+tkinterdnd2==0.7.0
+pypdf==6.21.4
